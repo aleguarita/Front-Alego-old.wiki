@@ -4,4 +4,4 @@ Este é um projeto interno da Seção de Programação Web da Assembleia Legisla
 
 Inicialmente os arquivos estavam no Dropbox e resolvi migrar para o GitHub.
 
-Estágio atual: alterar a ordem dos arquivos.
+Estágio atual: arquivos principais concluídos, documentando.
